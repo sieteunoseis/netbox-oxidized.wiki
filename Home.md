@@ -19,6 +19,24 @@ This plugin displays [Oxidized](https://github.com/ytti/oxidized) device configu
 - **Copy Button**: One-click copy of the full configuration
 - **Link to Oxidized**: Direct link to the device's version history in Oxidized
 
+### Config Search (v0.2.0+)
+- **Cross-device Search**: Search for a term across all Oxidized device configurations
+- **Line Context**: Shows matching lines with line numbers for each device
+- **Device Linking**: Results link directly to NetBox device pages
+- **Oxidized Links**: Quick link to open each device in Oxidized
+
+### Config Diff (v0.2.0+)
+- **Side-by-Side Comparison**: Compare running configs of two Oxidized devices
+- **Unified Diff View**: Color-coded unified diff with added/removed/hunk highlighting
+- **Toggle Views**: Switch between unified diff and side-by-side raw config views
+- **Dark Mode**: Fully compatible with NetBox dark mode
+
+### Config Audit (v0.2.0+)
+- **Security Hardening Checks**: Run [ciscoconfaudit](https://pypi.org/project/ciscoconfaudit/) against device configs
+- **Global & Interface Audits**: Checks both global and per-interface security settings
+- **Based on Cisco IOS XE Hardening Guide**: Industry-standard security baseline
+- **Rich Output**: Color-coded audit results with pass/fail status
+
 ### Node Status
 - **Backup Status**: Shows last backup time and success/failure status
 - **Model Info**: Displays the Oxidized model type (IOS, etc.)
@@ -33,6 +51,17 @@ This plugin displays [Oxidized](https://github.com/ytti/oxidized) device configu
 - **Device Roles**: Configurable list of device role slugs to show the tab for
 - **Manufacturers**: Configurable list of manufacturer slugs to filter by
 - **Flexible**: Empty lists mean show for all devices
+
+## Navigation Menu
+
+The plugin adds an **Oxidized** menu to the NetBox navigation with:
+
+| Group | Item | Description |
+|-------|------|-------------|
+| Configs | Config Search | Search across all device configurations |
+| Configs | Config Diff | Compare two device configs side-by-side |
+| Configs | Config Audit | Run security audit on a device config |
+| Settings | Configuration | Plugin settings and connection test |
 
 ## Requirements
 
