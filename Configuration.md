@@ -1,5 +1,3 @@
-# Configuration
-
 ## Plugin Settings
 
 Add the following to your NetBox `configuration.py` (or `plugins.py` for Docker):

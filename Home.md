@@ -1,5 +1,3 @@
-# NetBox Oxidized Plugin
-
 Welcome to the NetBox Oxidized Plugin documentation!
 
 This plugin displays [Oxidized](https://github.com/ytti/oxidized) device configuration backups directly in [NetBox](https://netbox.dev/) Device detail pages, providing quick access to network device configs without leaving NetBox.

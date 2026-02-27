@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ## Tab Not Showing
 
 ### Plugin not loaded
